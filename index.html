@@ -20,9 +20,9 @@
 </i>DS</a>
 <nav>
 <a class=on href="#home">Home</a>
-<a href="#story">Story</a>
+<a href="#story">Stories</a>
 <a href="#skills">Skills</a>
-<a href="#work">Work</a>
+<a href="#work">Projects</a>
 <a href="#about">About</a>
 <a href="#experience">Experience</a>
 <a class="cv" href="Disha-Sinha-Resume.pdf" download="Disha-Sinha-Resume.pdf">Download résumé ↓</a>
@@ -43,16 +43,16 @@
 <main>
 <section class=hero id=home>
 <div class=copy>
-<div class="mono status">Open to internships</div>
+<div class="hello"><em>&gt;_</em> Hey, I’m<span aria-hidden="true"></span></div>
 <h1 aria-label="Disha Sinha">
 <span style="--i:0">D</span><span style="--i:1">i</span><span style="--i:2">s</span><span style="--i:3">h</span><span style="--i:4">a</span>
 <br>
 <span style="--i:5">S</span><span style="--i:6">i</span><span style="--i:7">n</span><span style="--i:8">h</span><span style="--i:9">a</span><em>.</em>
 </h1>
-<div class=role>Software Engineer <em>✳</em> AI/ML Developer</div>
-<p>I build student workspaces, workout recommenders and the APIs behind them.</p>
+<div class=role><em>//</em> Full-stack developer <em>+</em> applied AI</div>
+<p>I’m a CS student at Bennett University. I build tools for campus life and experiment with machine learning along the way.</p>
 <div class=actions>
-<a class=pill href="#work">View work <b>↓</b>
+<a class=pill href="#work">My projects <b>↓</b>
 </a>
 <a class="pill outline" href="Disha-Sinha-Resume.pdf" download="Disha-Sinha-Resume.pdf">Download résumé <svg width=18 height=18 viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=2>
 <path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/>
@@ -64,8 +64,8 @@
 <a href="https://www.linkedin.com/in/disha-sinha-75a598316/">LinkedIn ↗</a>
 <a href="mailto:disha.sinha2612@gmail.com">Email ↗</a>
 </div>
-<a class=storyLink href="#story">
-<i>↓</i> Scroll through my builds</a>
+<div class="availability"><i></i> Open to internships</div><a class=storyLink href="#story">
+<i>↓</i> How I built them</a>
 </div>
 <div class=art>
 <div class=grid>
@@ -118,8 +118,8 @@
 <section id="story" aria-label="Project stories">
 <div class="chapterHead">
 <small>
-<em>00 /</em> Engineering stories</small>
-<h2>One question at a time<em>.</em>
+<em>~/</em>disha/notes</small>
+<h2>How I built it<em>.</em>
 </h2>
 </div>
 <div class="narrative">
@@ -399,34 +399,16 @@
 </div>
 </div>
 <div class="chapters">
-<article>
-<small>
-<em>01 / 03</em> &nbsp; StudyOrbit</small>
-<h3>Where did I save that PDF?</h3>
-<p>It was usually in a group chat, far away from the deadline in my calendar. So I built one place to find a document, plan the work and start a focus session.</p>
-<p>For document search, the pipeline extracts text, splits it into passages and turns each passage into a searchable vector.</p>
-</article>
-<article>
-<small>
-<em>02 / 03</em> &nbsp; FitAI</small>
-<h3>What if the model is missing?</h3>
-<p>I wanted workout suggestions to work even on a fresh installation. FitAI starts with rules and adds model scoring when a trained model is available.</p>
-<p>The difficulty rules set 2 sets of 12 reps for beginners, 3 of 10 for intermediate users and 4 of 8 for advanced users.</p>
-</article>
-<article>
-<small>
-<em>03 / 03</em> &nbsp; EdgeAuth</small>
-<h3>What if the network drops?</h3>
-<p>Our team needed to verify workers at sites with unreliable connectivity. I worked on the computer vision pipeline for liveness checks and face matching.</p>
-<p>The device checks a blink, turn or smile, compares face embeddings and saves the result locally. Sync can wait until the connection returns.</p>
-</article>
+<article><small><em>01 / 03</em> StudyOrbit</small><h3>Finding a PDF was half the work.</h3><p>My notes were in one place, the link was somewhere in a group chat, and the deadline was on my calendar. I wanted to start studying without retracing my steps.</p><p>I wanted to search by what I remembered from class. So StudyOrbit breaks documents into passages and compares their meaning with your question.</p></article>
+<article><small><em>02 / 03</em> FitAI</small><h3>I gave the model a backup.</h3><p>Imagine opening a workout app, picking your goal, and getting a blank screen because a model file didn’t load.</p><p>I kept a set of rules in the API. They use your experience level to set reps and sets, so you can still get a workout when the model is unavailable.</p></article>
+<article><small><em>03 / 03</em> EdgeAuth</small><h3>The Wi-Fi can wait.</h3><p>Our team was building a way to verify workers at remote sites. A weak signal shouldn’t leave someone waiting at the entrance.</p><p>I worked on the part that checks a blink, head turn or smile and compares faces. The device saves the result locally and syncs when it’s back online.</p></article>
 </div>
 </div>
 </section>
 <section id=skills>
 <small>
-<em>01 /</em> Technical skills</small>
-<h2>My developer toolkit<em>.</em>
+<em>~/</em>disha/stack</small>
+<h2>Tools I use<em>.</em>
 </h2>
 <div class=matrix>
 <article class=cell>
@@ -541,15 +523,13 @@
 </section>
 <section id=work>
 <small>
-<em>02 /</em> Featured projects</small>
-<h2>Inside my builds<em>.</em>
+<em>~/</em>disha/projects</small>
+<h2>What I’ve built<em>.</em>
 </h2>
 <article class=feature>
 <div>
 <small>01 &nbsp; / &nbsp; Full-stack · Education</small>
-<h3>StudyOrbit</h3>
-<p>I kept losing the link to my reading material in one app while the deadline sat in another. I built a workspace where students can search files, plan tasks, track focus sessions and ask questions about their documents.</p>
-<p>Firebase handles sign-in. The server checks each session and uses Prisma to keep study records tied to the right account in PostgreSQL.</p>
+<h3>StudyOrbit</h3><p class=lead>My study desk in one browser tab.</p><p>I can save a lecture PDF, add the due date and start a focus timer without switching apps. I used Firebase for sign-in and Prisma with PostgreSQL to keep each student’s workspace separate.</p>
 <div class=tags>
 <span>Next.js</span>
 <span>TypeScript</span>
@@ -596,9 +576,7 @@
 <article class=feature>
 <div>
 <small>02 &nbsp; / &nbsp; Recommendations · Fitness</small>
-<h3>FitAI</h3>
-<p>I built a workout tracker for home and gym sessions. It uses goals, equipment and past workouts to suggest exercises, then charts sets, reps and consistency over time.</p>
-<p>The Express API ranks exercises using rules. It can also load a trained model exported from Python. If that file is missing, the rules still work.</p>
+<h3>FitAI</h3><p class=lead>A workout planner that remembers my last session.</p><p>I built a tracker for home and gym workouts. It ranks exercises using goals, equipment and workout history. I used React for the charts and Express for the recommendation API.</p>
 <div class=tags>
 <span>React</span>
 <span>Express</span>
@@ -636,70 +614,41 @@
 </article>
 <div class=minor id=projects>
 </div>
-<h3 class=sub>More from my GitHub</h3>
+<h3 class=sub>More things I’ve tried</h3>
 <div class=extras>
 <a href="https://github.com/dishasinha2/deadlinegenie-AI-web">
-<em>↗</em>DeadlineGenie Web<p>TypeScript client for AI-assisted deadline planning.</p>
+<em>↗</em>DeadlineGenie Web<p>I built the web planner in TypeScript to help turn deadlines into a schedule.</p>
 </a>
 <a href="https://github.com/dishasinha2/deadlinegenie-ai">
-<em>↗</em>DeadlineGenie Android<p>Kotlin companion for planning on mobile.</p>
+<em>↗</em>DeadlineGenie Android<p>The Android side of the planner, written in Kotlin.</p>
 </a>
 <a href="https://github.com/dishasinha2/lifeos">
-<em>↗</em>LifeOS<p>A Streamlit dashboard for screen time and digital wellbeing.</p>
+<em>↗</em>LifeOS<p>A closer look at where my screen time goes, built with Streamlit.</p>
 </a>
 <a href="https://github.com/dishasinha2/SatQuery">
-<em>↗</em>SatQuery<p>Ask questions about satellite imagery.</p>
+<em>↗</em>SatQuery<p>A way to explore satellite images by asking questions.</p>
 </a>
 <a href="https://github.com/dishasinha2/multiverse">
-<em>↗</em>Parallel You<p>A hackathon project exploring possible futures with ML and generated scenarios.</p>
+<em>↗</em>Parallel You<p>A hackathon experiment that imagines how different choices might play out.</p>
 </a>
 <a href="https://github.com/dishasinha2/fridge2feast-ai">
-<em>↗</em>Fridge2Feast AI<p>Recipe ideas based on ingredients already in the kitchen.</p>
+<em>↗</em>Fridge2Feast AI<p>I tell it what’s in the fridge. It suggests what I can cook.</p>
 </a>
 </div>
 </section>
 <section id=about>
 <small>
-<em>03 /</em> About me</small>
-<h2>Behind the code<em>.</em>
+<em>~/</em>disha/about</small>
+<h2>A little about me<em>.</em>
 </h2>
-<div class=stats>
-<div>
-<strong>05<em>.</em>
-</strong>
-<small>Featured projects</small>
-</div>
-<div>
-<strong>02<em>.</em>
-</strong>
-<small>Internships</small>
-</div>
-<div>
-<strong>02<em>.</em>
-</strong>
-<small>Leadership roles</small>
-</div>
-<div>
-<strong>2028<em>.</em>
-</strong>
-<small>Expected graduation</small>
-</div>
-</div>
-<div class=bio>
-<div>
-<h3>Hi, I’m Disha.</h3>
-<p>I study computer science at Bennett University in Greater Noida. Most of my projects start with a small frustration, like losing a class PDF or wondering which workout to do with the equipment I have at home.</p>
-<p>I like working across the stack. A button that says “Suggest a workout” raises a few questions for me. What should the API return? How much history does it need? What happens if the model is offline?</p>
-<p>Outside development, I help students prepare for placements through Dean Career Cloud. Workshops and outreach give me a chance to hear what other students struggle with and explain technical ideas in everyday language.</p>
-</div>
-<dl class=facts>
+<div class=bio><div><h3>I like knowing what happens after the click.</h3><p>I’ll start with a screen I want to use. Then I get curious about the API behind it, how the data fits together and what happens if something breaks. That’s how I ended up working across the stack.</p><p>At Bennett, I also help run placement workshops through Dean Career Cloud. It’s where I get to work with other students on something we’re all figuring out together.</p><p>Right now, I’m learning how to make AI features useful even when the input is messy or the model is offline.</p></div><dl class=facts>
 <div>
 <dt>Based in</dt>
 <dd>New Delhi, India</dd>
 </div>
 <div>
 <dt>Studying</dt>
-<dd>B.Tech in Computer Science Engineering · Bennett University</dd>
+<dd>B.Tech CSE · Bennett University · Class of 2028</dd>
 </div>
 <div>
 <dt>Looking for</dt>
@@ -712,13 +661,13 @@
 <div>
 <dt>Code tour</dt>
 <dd>
-<a class=textlink href="https://github.com/dishasinha2/dishasinha2/blob/main/CODE-TOUR.md">Walk through my source code ↗</a>
+<a class=textlink href="https://github.com/dishasinha2/dishasinha2/blob/main/CODE-TOUR.md">Read my code notes ↗</a>
 </dd>
 </div>
 <div>
 <dt>Recruiters</dt>
 <dd>
-<a class=textlink href="https://github.com/dishasinha2/dishasinha2/blob/main/RECRUITER.md">Quick profile ↗</a>
+<a class=textlink href="https://github.com/dishasinha2/dishasinha2/blob/main/RECRUITER.md">Recruiter overview ↗</a>
 </dd>
 </div>
 </dl>
@@ -726,8 +675,8 @@
 </section>
 <section id=experience>
 <small>
-<em>04 /</em> Experience & leadership</small>
-<h2>My journey<em>.</em>
+<em>~/</em>disha/experience</small>
+<h2>Where I’ve worked<em>.</em>
 </h2>
 <div class=timeline id=jobs>
 </div>
@@ -778,10 +727,10 @@
 </main>
 <footer id=contact>
 <small>
-<em>05 /</em> Contact</small>
-<h2>Let’s build together<em>.</em>
+<em>~/</em>disha/contact</small>
+<h2>Say hello<em>.</em>
 </h2>
-<p>I’m open to software engineering and AI/ML internships. Have a role or project in mind? I’d love to hear what you’re building.</p>
+<p>I’m looking for a software engineering or AI/ML internship. If you’re hiring, I’d love to hear about the problem your team is working on.</p>
 <a id=email href="mailto:disha.sinha2612@gmail.com">disha.sinha2612@gmail.com</a>
 <button id=copy>Copy email</button>
 <a href="https://github.com/dishasinha2">GitHub ↗</a>
