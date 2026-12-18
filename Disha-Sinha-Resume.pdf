@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3988 >>
+stream
+BT 0.09 0.09 0.09 rg /F2 26 Tf 44 796 Td (Disha Sinha) Tj ET
+BT 0.09 0.09 0.09 rg /F2 12 Tf 44 771 Td (Software Engineer   /   Full-Stack Development & Machine Learning) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 750 Td (New Delhi, India    |    disha.sinha2612@gmail.com    |    github.com/dishasinha2) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 735 Td (linkedin.com/in/disha-sinha-75a598316/) Tj ET
+BT 0.75 0.22 0 rg /F2 12 Tf 44 710 Td (EDUCATION) Tj ET
+BT 0.09 0.09 0.09 rg /F2 10 Tf 44 689 Td (Bennett University, Greater Noida   |   B.Tech in Computer Science Engineering   |   2024 - 2028) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 672 Td (Arwachin Bharti Bhawan Senior Secondary School   |   Class XII, 2024) Tj ET
+BT 0.75 0.22 0 rg /F2 12 Tf 44 647 Td (TECHNICAL SKILLS) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 626 Td (Languages: Python, Java, C++, JavaScript, TypeScript, SQL) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 611 Td (Web: React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, REST APIs) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 596 Td (Databases: PostgreSQL, SQLite, Prisma, Supabase) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 581 Td (ML and tools: XGBoost, scikit-learn, Jupyter Notebook, Git, Docker, Linux) Tj ET
+BT 0.75 0.22 0 rg /F2 12 Tf 44 556 Td (EXPERIENCE) Tj ET
+BT 0.09 0.09 0.09 rg /F2 11 Tf 44 535 Td (AI Summer Intern   |   Mirai School of Technology   |   July - August 2026) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 518 Td (Worked with mentors and peers on practical applications of neural networks, natural language processing,) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 503 Td (computer vision and data science during an eight-week internship.) Tj ET
+BT 0.09 0.09 0.09 rg /F2 11 Tf 44 481 Td (HR Intern   |   CollegeTips.in   |   July - August 2024) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 464 Td (Assisted with screening, onboarding, recruitment documentation and candidate communication.) Tj ET
+BT 0.75 0.22 0 rg /F2 12 Tf 44 439 Td (SELECTED PROJECTS) Tj ET
+BT 0.09 0.09 0.09 rg /F2 11 Tf 44 418 Td (StudyOrbit   |   Next.js, TypeScript, Firebase Auth, Prisma, PostgreSQL) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 401 Td (Built a student workspace with scheduling, a resource library, sticky notes, a whiteboard and focus tracking.) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 386 Td (Used Firebase sign-in and server-side session checks to link study data to each account in PostgreSQL.) Tj ET
+BT 0.09 0.09 0.09 rg /F2 11 Tf 44 364 Td (FitAI   |   React, Express, SQLite, Python, scikit-learn) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 347 Td (Built a gym and home workout tracker with goal-based exercise ranking and progress charts.) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 332 Td (Integrated optional model scoring with a rules-based fallback when the trained model is unavailable.) Tj ET
+BT 0.09 0.09 0.09 rg /F2 11 Tf 44 310 Td (EcoPulse AI   |   FastAPI, Redis, PostgreSQL, Docker) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 293 Td (Carbon-aware scheduler for AI workloads with background workers and fallback handling for electricity data.) Tj ET
+BT 0.75 0.22 0 rg /F2 12 Tf 44 268 Td (LEADERSHIP) Tj ET
+BT 0.09 0.09 0.09 rg /F2 10 Tf 44 247 Td (Sub-Head, Training and Placement   |   Dean Career Cloud, Bennett University   |   Present) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 230 Td (Support placement preparation workshops and student outreach.) Tj ET
+BT 0.09 0.09 0.09 rg /F2 10 Tf 44 209 Td (Campus Ambassador   |   Entrepreneurship Development Cell, IIT Delhi   |   2025 - 2026) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 192 Td (Promoted entrepreneurship initiatives and connected students with programs.) Tj ET
+BT 0.75 0.22 0 rg /F2 12 Tf 44 167 Td (PROFESSIONAL LEARNING) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 146 Td (TCS iON - Artificial Intelligence   |   Tata Group - Data Analytics   |   Deloitte - Technology Consulting) Tj ET
+BT 0.09 0.09 0.09 rg /F1 10 Tf 44 131 Td (Internshala - Python   |   Microsoft - Web Development   |   Udemy - C++) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4435
+%%EOF
