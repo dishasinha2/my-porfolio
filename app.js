@@ -34,3 +34,51 @@ function storyScroll(){
 }
 onscroll=storyScroll;window.addEventListener('resize',storyScroll);storyScroll();
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){$('.hero').addEventListener('pointermove',event=>{if(event.pointerType==='mouse')$('.art').style.setProperty('--x',((event.clientX/innerWidth-.5)*22)+'px')})}
+
+// Track gaze in the source image's units, including object-fit letterboxing.
+(()=>{
+  const face=$('.portrait'), layer=$('.gaze'), irises=layer.querySelectorAll('.iris');
+  const title=$('.copy h1'), letters=[...title.querySelectorAll('span')];
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  let x=0,y=0,tx=0,ty=0,frame=0,release;
+  function animate(){
+    x+=(tx-x)*.21; y+=(ty-y)*.21;
+    irises.forEach(el=>el.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')'));
+    frame=Math.hypot(x-tx,y-ty)>.025?requestAnimationFrame(animate):0;
+  }
+  function aim(a,b){tx=a;ty=b;if(!frame)frame=requestAnimationFrame(animate)}
+  function rest(){layer.classList.remove('tracking');aim(0,0)}
+  function follow(e){
+    if(reduced.matches)return;
+    const box=face.getBoundingClientRect(), side=Math.min(box.width,box.height);
+    if(!side||box.bottom<0||box.top>innerHeight)return;
+    const dx=e.clientX-(box.left+box.width/2-side*73/1254);
+    const dy=e.clientY-(box.bottom-side*862/1254);
+    const distance=Math.hypot(dx,dy,side*.17);
+    layer.classList.add('tracking');
+    aim(15.5*dx/distance,6.8*dy/distance);
+    clearTimeout(release);
+    if(e.pointerType==='touch')release=setTimeout(rest,1200);
+  }
+  window.addEventListener('pointermove',follow,{passive:true});
+  window.addEventListener('pointerdown',follow,{passive:true});
+  document.documentElement.addEventListener('pointerleave',rest);
+  window.addEventListener('blur',rest);
+  window.addEventListener('scroll',rest,{passive:true});
+  function settle(){letters.forEach(el=>{el.style.removeProperty('--lift');el.style.removeProperty('--lean')})}
+  title.addEventListener('pointermove',e=>{
+    if(reduced.matches)return;
+    const box=title.getBoundingClientRect();
+    letters.forEach(el=>{
+      const cx=box.left+el.offsetLeft-title.offsetLeft+el.offsetWidth/2;
+      const cy=box.top+el.offsetTop-title.offsetTop+el.offsetHeight/2;
+      const delta=(e.clientX-cx)/(box.height*.32);
+      const strength=Math.max(0,1-Math.hypot(delta,(e.clientY-cy)/(box.height*.52)));
+      el.style.setProperty('--lift',(-.095*strength)+'em');
+      el.style.setProperty('--lean',(delta*strength*14)+'deg');
+    });
+  });
+  title.addEventListener('pointerleave',settle);
+  title.addEventListener('pointercancel',settle);
+  reduced.addEventListener('change',()=>{rest();settle()});
+})();
